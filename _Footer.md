@@ -8,6 +8,7 @@
 - [Directory Structure](Directory-Structure)
 - [Contributing](Contributing)
 - [FAQ](FAQ)
+- [Documentation](Detailed Documentation)
 
 ### **About**
 
