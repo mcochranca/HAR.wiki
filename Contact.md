@@ -1,7 +1,7 @@
 For questions, suggestions, or support:
 
-	•	Email: [your.email@example.com](mailto:your.email@example.com)
-	•	GitHub Issues: [Open an issue](https://github.com/yourusername/har-system/issues)
+	•	Email: [yomcochran@sagelyf.com](mailto:mcochran@sagelyf.com)
+	•	GitHub Issues: [Open an issue](https://github.com/mcochranca/HAR/issues)
 
 Additional Suggestions for the Wiki
 
