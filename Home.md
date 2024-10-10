@@ -6,13 +6,13 @@ Welcome to the **Human Activity Recognition (HAR) System** wiki! This is the cen
 
 ## **Quick Links:**
 
-- [Getting Started](#getting-started)
-- [Project Overview](#project-overview)
-- [Directory Structure](#directory-structure)
-- [Detailed Documentation](#detailed-documentation)
-- [Development Guidelines](#development-guidelines)
-- [Contributing](#contributing)
-- [FAQ](#faq)
-- [References](#references)
-- [Acknowledgments](#acknowledgments)
-- [Contact](#contact)
+- [Getting Started](Getting-Started)
+- [Project Overview](Project-Overview)
+- [Directory Structure](Directory-Structure)
+- [Detailed Documentation](Detailed-Documentation)
+- [Development Guidelines](Development-Guidelines)
+- [Contributing](Contributing)
+- [FAQ](FAQ)
+- [References](References)
+- [Acknowledgments](Acknowledgments)
+- [Contact](Contact)
