@@ -1,7 +1,9 @@
 For questions, suggestions, or support:
 
-	•	Email: [yomcochran@sagelyf.com](mailto:mcochran@sagelyf.com)
-	•	GitHub Issues: [Open an issue](https://github.com/mcochranca/HAR/issues)
+# Email: 
+[mcochran@sagelyf.com](mailto:mcochran@sagelyf.com)
+# GitHub Issues: 
+[Open an issue](https://github.com/mcochranca/HAR/issues)
 
 Additional Suggestions for the Wiki
 
