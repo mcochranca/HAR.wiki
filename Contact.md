@@ -5,7 +5,7 @@ For questions, suggestions, or support:
 # GitHub Issues: 
 [Open an issue](https://github.com/mcochranca/HAR/issues)
 
-_** NEED TO ADD**_
+_**NEED TO ADD**_
 	•	Screenshots and Diagrams: Visual aids can significantly enhance understanding.
 	•	Code Examples: Include snippets where helpful.
 	•	Best Practices: Document any best practices you’ve adopted.
