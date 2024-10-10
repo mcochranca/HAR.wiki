@@ -11,9 +11,9 @@
 
 ### **About**
 
-- [HAR System Repository](https://github.com/yourusername/har-system)
+- [HAR System Repository](https://github.com/mcochranca/HAR)
 - [License](LICENSE)
-- [Contact](mailto:your.email@example.com)
+- [Contact](mailto:mcochran@sagelyf.com)
 
 ---
 
